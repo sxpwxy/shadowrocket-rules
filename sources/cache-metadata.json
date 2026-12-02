@@ -252,9 +252,9 @@
     "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/xai"
   },
   "openai-voice": {
-    "official_creation_time": "2026-11-24T19:31:46.967853+00:00",
-    "rules": 444,
-    "sha256": "b794a112a504d35587e671edfd6de3aae14e05f4f581c077cf1d33d3cf4fec91",
+    "official_creation_time": "2026-12-02T01:33:41.408510+00:00",
+    "rules": 576,
+    "sha256": "c2499bc1a900335ded87a383ac06f8ade993e1bc7aae4d7c749b75bfde37e460",
     "url": "https://openai.com/chatgpt-voice.json"
   }
 }
