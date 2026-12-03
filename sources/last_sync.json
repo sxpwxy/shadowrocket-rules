@@ -2,7 +2,7 @@
   "ai_domain_rules": 230,
   "blocked_broad_ai_rules": [],
   "branch": "main",
-  "last_successful_fetch_utc": "2026-12-02T17:30:57.792523+00:00",
+  "last_successful_fetch_utc": "2026-12-03T21:35:19.646486+00:00",
   "main_rules_per_config": 39,
   "offline_build": false,
   "repository": "sxpwxy/shadowrocket-rules",
