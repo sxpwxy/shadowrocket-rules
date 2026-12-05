@@ -2,7 +2,7 @@
   "ai_domain_rules": 230,
   "blocked_broad_ai_rules": [],
   "branch": "main",
-  "last_successful_fetch_utc": "2026-12-04T11:05:23.885756+00:00",
+  "last_successful_fetch_utc": "2026-12-05T03:40:12.557426+00:00",
   "main_rules_per_config": 39,
   "offline_build": false,
   "repository": "sxpwxy/shadowrocket-rules",
@@ -261,12 +261,12 @@
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/xai"
     },
     "openai-voice": {
-      "official_creation_time": "2026-12-02T01:33:41.408510+00:00",
-      "rules": 576,
-      "sha256": "c2499bc1a900335ded87a383ac06f8ade993e1bc7aae4d7c749b75bfde37e460",
+      "official_creation_time": "2026-12-05T01:30:49.256049+00:00",
+      "rules": 594,
+      "sha256": "b378eb590bb36d8ffa2dbdf057e8d6f803cb5e51abcbb19df026ab3deafe6f66",
       "url": "https://openai.com/chatgpt-voice.json"
     }
   },
   "validation_scope": "Static format and references; no live Shadowrocket engine or user node test.",
-  "voice_ip_rules": 576
+  "voice_ip_rules": 594
 }

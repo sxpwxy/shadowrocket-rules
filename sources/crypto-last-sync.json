@@ -504,14 +504,14 @@
     "DOMAIN-SUFFIX,crunchbase.com",
     "DOMAIN-SUFFIX,ipfs.io"
   ],
-  "last_successful_fetch_utc": "2026-12-04T11:05:24.231547+00:00",
+  "last_successful_fetch_utc": "2026-12-05T03:40:13.027531+00:00",
   "offline_build": false,
   "rules": 403,
   "sources": [
     {
       "domain_rules": 241,
       "id": "metacubex-cryptocurrency",
-      "sha256": "dd4f2395b61f7cfb01d7ee2d22fb5ba18ab289836714afc06fa59d9ff354c17b",
+      "sha256": "e361f6bf6afe3685b9df9a8dea9c204a0a0c90193c8b232236711b46e6d99014",
       "skipped_rules": [],
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-cryptocurrency.yaml"
     },
