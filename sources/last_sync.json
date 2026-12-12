@@ -1,8 +1,8 @@
 {
-  "ai_domain_rules": 230,
+  "ai_domain_rules": 237,
   "blocked_broad_ai_rules": [],
   "branch": "main",
-  "last_successful_fetch_utc": "2026-12-11T11:36:14.084196+00:00",
+  "last_successful_fetch_utc": "2026-12-12T11:52:45.404473+00:00",
   "main_rules_per_config": 39,
   "offline_build": false,
   "repository": "sxpwxy/shadowrocket-rules",
@@ -226,8 +226,8 @@
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/github-copilot"
     },
     "ai-google-deepmind": {
-      "rules": 50,
-      "sha256": "fa60e3f80e1487e38c04c92973102ff481c961e620b9bb11fb8585451f5ff2db",
+      "rules": 57,
+      "sha256": "4c52d6f9620d3deb9504434a03bb7ef75ecd50af073872abc948b648b5ac8d4e",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind"
     },
     "ai-jetbrains-ai": {
@@ -261,12 +261,12 @@
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/xai"
     },
     "openai-voice": {
-      "official_creation_time": "2026-12-09T18:33:43.854133+00:00",
-      "rules": 871,
-      "sha256": "dd3248ce625cb90bfac948baa91b53c078f74142e14aa13695177f2ba2e36f1d",
+      "official_creation_time": "2026-12-11T18:32:40.905095+00:00",
+      "rules": 859,
+      "sha256": "dc02a63459b8ecec042ce70e90a2470424103901cdae97b73cd2ec35e55dddcf",
       "url": "https://openai.com/chatgpt-voice.json"
     }
   },
   "validation_scope": "Static format and references; no live Shadowrocket engine or user node test.",
-  "voice_ip_rules": 871
+  "voice_ip_rules": 859
 }
